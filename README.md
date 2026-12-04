@@ -1,13 +1,15 @@
-Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/imaginary-time-pairing-barriers; archived copy with full history. Licence unchanged.
+Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
+
+README.md was edited after release and is excluded from this check.
 
 Zenodo: <https://doi.org/10.5281/zenodo.24374043>
 
 # Replay supplement for Imaginary-time estimates and method barriers beyond the two-thirds adiabatic bound
-Research record: [Imaginary-time estimates and method barriers beyond the two-thirds adiabatic bound](https://supermatics.io/research/imaginary-time-pairing-barriers).
+Research record: [Imaginary-time estimates and method barriers beyond the two-thirds adiabatic bound](https://doi.org/10.5281/zenodo.24374043).
 
-Davis Rens, SuperMatics Inc. ([ORCID](https://orcid.org/0000-0001-5839-5197)).
+Davis Rens, SuperMatics (acquired 2026) ([ORCID](https://orcid.org/0000-0001-5839-5197)).
 
-This repository accompanies the preprint [Imaginary-time estimates and method barriers beyond the two-thirds adiabatic bound](https://doi.org/10.5281/zenodo.24374043). The replay supplement is [10.5281/zenodo.24374045](https://doi.org/10.5281/zenodo.24374045). The source repository is [imaginary-time-pairing-barriers](https://github.com/SuperMatics-Inc/imaginary-time-pairing-barriers). Related prior notes are [Suppression of electronic pair order for slow lattice phonons](https://doi.org/10.5281/zenodo.24366508), [Pair density matrices and axial helicity for quantum bond phonons on cylinders](https://doi.org/10.5281/zenodo.24369897), and [A two-thirds-power adiabatic bound for electronic pair order](https://doi.org/10.5281/zenodo.24372238).
+This repository accompanies the preprint [Imaginary-time estimates and method barriers beyond the two-thirds adiabatic bound](https://doi.org/10.5281/zenodo.24374043). The replay supplement is [10.5281/zenodo.24374045](https://doi.org/10.5281/zenodo.24374045). The source repository is [imaginary-time-pairing-barriers](https://github.com/davrens101/imaginary-time-pairing-barriers). Related prior notes are [Suppression of electronic pair order for slow lattice phonons](https://doi.org/10.5281/zenodo.24366508), [Pair density matrices and axial helicity for quantum bond phonons on cylinders](https://doi.org/10.5281/zenodo.24369897), and [A two-thirds-power adiabatic bound for electronic pair order](https://doi.org/10.5281/zenodo.24372238).
 
 ## Scope and evidence
 
@@ -44,7 +46,7 @@ With Python 3.12+, install `mpmath` and run both mutant-checking drivers from th
 python -m pip install mpmath==1.4.1
 (cd replay/linear5 && python -B replay.py --all-mutants)
 (cd replay/stage3 && python -B replay.py --all-mutants)
-sha256sum -c MANIFEST.sha256
+grep -vE ' [*]?(\./)?README\.md MANIFEST.sha256 | sha256sum -c -
 ```
 
 The manuscript can be built from `paper/` with Tectonic:
