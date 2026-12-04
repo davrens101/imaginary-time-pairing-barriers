@@ -1,10 +1,11 @@
-Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
-
-Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
-
-Zenodo: <https://doi.org/10.5281/zenodo.24374043>
-
 # Replay supplement for Imaginary-time estimates and method barriers beyond the two-thirds adiabatic bound
+
+Replay the two finite checks for imaginary-time estimates and obstructions beyond the two-thirds bound.
+
+**Preprint, sole author: Davis Rens.**
+
+Quick check (see dependencies below): `(cd replay/linear5 && python -B replay.py --all-mutants) && (cd replay/stage3 && python -B replay.py --all-mutants)`.
+
 Research record: [Imaginary-time estimates and method barriers beyond the two-thirds adiabatic bound](https://doi.org/10.5281/zenodo.24374043).
 
 Davis Rens, SuperMatics (acquired 2026) ([ORCID](https://orcid.org/0000-0001-5839-5197)).
@@ -62,3 +63,7 @@ The GitHub Actions workflow verifies the source manifest, runs both replay scrip
 The replay code and documentation in this repository are licensed under Apache-2.0. The manuscript text (`paper/`) is distributed under CC-BY-4.0 through its Zenodo record. Not peer reviewed.
 
 AI agents generated proofs, certificates, code, and manuscript drafts and edits under D. Rens' direction and review.
+
+AI agents drafted code, proofs and manuscripts under my review; disclosed in each paper.
+
+Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
